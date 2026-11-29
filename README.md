@@ -8,6 +8,6 @@
 
 <img src="https://komarev.com/ghpvc/?username=bucdtm&label=Visitor%20count&style=for-the-badge&color=555555&abbreviated=true" width="150" alt="Visitor Count"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://media1.tenor.com/m/e0MtrpZ0RxcAAAAd/nikl-kokou-no-hito.gif" alt="Climber" width="400"/>
+<img src="https://media1.tenor.com/m/e0MtrpZ0RxcAAAAd/nikl-kokou-no-hito.gif" alt="Climber" width="1000"/>
