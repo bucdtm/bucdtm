@@ -10,4 +10,4 @@
 
 <br/>
 
-<img src="https://media1.tenor.com/m/e0MtrpZ0RxcAAAAd/nikl-kokou-no-hito.gif" alt="Climber" width="800"/>
+<img src="https://media1.tenor.com/m/e0MtrpZ0RxcAAAAd/nikl-kokou-no-hito.gif" alt="Climber" width="600" height="400"/>
