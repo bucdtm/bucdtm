@@ -5,4 +5,4 @@ Looking for Internships
 
 [Portfolio](https://bucdtm.github.io/)
 
-<img src="gojo.gif" alt="Animation" width="300" />
+<img src="gojo.gif" alt="Animation"/>
