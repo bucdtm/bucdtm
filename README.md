@@ -1,7 +1,8 @@
 # I'm Pablo Camilo
 <br/>
-# Currently studying MAD
-# Looking for Internships
+Currently studying MAD
+<br/>
+Looking for Internships
 <br/>
 [Portfolio](https://bucdtm.github.io/)
 <br/><br/>
