@@ -5,6 +5,6 @@ Looking for Internships
 
 [Portfolio](https://bucdtm.github.io/)
 
-<img src="https://giffiles.alphacoders.com/221/221617.gif" alt="Animation" width="300" />
-
-![Animation](https://giffiles.alphacoders.com/221/221617.gif)
+<a href="https://gifs.alphacoders.com/gifs/view/221617">
+  <img src="https://giffiles.alphacoders.com/221/221617.gif" alt="Animation" width="300" />
+</a>
